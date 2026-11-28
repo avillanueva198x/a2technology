@@ -2,7 +2,7 @@ import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const origin = "https://www.a2technology.com.pe";
 
-function softwareApplicationSchema(name, description) {
+function softwareApplicationSchema(name, description, route) {
   return JSON.stringify({
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
@@ -10,7 +10,10 @@ function softwareApplicationSchema(name, description) {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     description,
-    provider: { "@type": "Organization", name: "A2 Technology" },
+    url: `${origin}/${route}/`,
+    inLanguage: "es-PE",
+    areaServed: [{ "@type": "AdministrativeArea", name: "Ayacucho" }, { "@type": "Country", name: "Perú" }],
+    provider: { "@type": "Organization", name: "A2 Technology", url: `${origin}/` },
   });
 }
 
@@ -24,27 +27,30 @@ const pages = {
     description: "Términos y condiciones de los sistemas SaaS de A2 Technology: disponibilidad del servicio, responsabilidades del cliente y condiciones de la suscripción.",
   },
   qatuy: {
-    title: "Qatuy | Sistema de ventas con facturación electrónica SUNAT",
-    description: "Punto de venta, inventario multialmacén, caja por turno y facturación electrónica SUNAT para bodegas, ferreterías, licorerías y más.",
+    title: "Qatuy | Sistema de ventas e inventario en Ayacucho",
+    description: "Punto de venta, stock por almacén y caja por turno para bodegas, ferreterías y tiendas con RUC. Hecho en Ayacucho, Perú. Pide una demo por WhatsApp.",
     schema: softwareApplicationSchema(
       "Qatuy",
-      "Sistema de punto de venta, inventario multialmacén y facturación electrónica SUNAT para pymes peruanas."
+      "Sistema de punto de venta, stock por almacén y caja por turno para negocios con RUC en Perú.",
+      "qatuy"
     ),
   },
   wasi: {
-    title: "Wasi Sys | Software para hoteles y hostales pequeños en Perú",
-    description: "Gestiona reservas, check-in, caja por turno y tienda de tu hotel u hostal desde el celular. Sistema peruano, con soporte directo por WhatsApp.",
+    title: "Wasi Sys | Software para hostales y hoteles en Ayacucho",
+    description: "Reservas, check-in, caja por turno y tienda para hoteles y hostales pequeños. Sistema hecho en Ayacucho, Perú, con atención directa por WhatsApp.",
     schema: softwareApplicationSchema(
       "Wasi Sys",
-      "Sistema de gestión hotelera para hoteles y hostales pequeños en Perú: reservas, check-in, caja por turno y tienda."
+      "Sistema de gestión hotelera para hoteles y hostales pequeños en Perú: reservas, check-in, caja por turno y tienda.",
+      "wasi"
     ),
   },
   grass: {
-    title: "GrassManager | Sistema para canchas de fútbol y reservas deportivas",
-    description: "Controla reservas por hora, señas y ventas de cafetín en tu complejo de canchas sintéticas. Evita cruces de turno y pagos sin registrar.",
+    title: "GrassManager | Sistema para canchas deportivas, Ayacucho",
+    description: "Reservas por hora, señas y ventas del cafetín para complejos de canchas deportivas. Hecho en Ayacucho, Perú. Pide una demostración por WhatsApp.",
     schema: softwareApplicationSchema(
       "GrassManager",
-      "Sistema de reservas por hora, señas y ventas de cafetín para complejos de canchas deportivas."
+      "Sistema de reservas por hora, señas y ventas de cafetín para complejos de canchas deportivas.",
+      "grass"
     ),
   },
 };
