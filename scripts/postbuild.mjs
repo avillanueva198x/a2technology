@@ -27,8 +27,8 @@ const pages = {
     description: "Términos y condiciones de los sistemas SaaS de A2 Technology: disponibilidad del servicio, responsabilidades del cliente y condiciones de la suscripción.",
   },
   qatuy: {
-    title: "Qatuy | Sistema de ventas e inventario en Ayacucho",
-    description: "Punto de venta, stock por almacén y caja por turno para bodegas, ferreterías y tiendas con RUC. Hecho en Ayacucho, Perú. Pide una demo por WhatsApp.",
+    title: "Qatuy | Ventas y facturación electrónica SUNAT, Ayacucho",
+    description: "Punto de venta, stock por almacén, caja por turno y facturación electrónica SUNAT para negocios con RUC. Hecho en Ayacucho, Perú. Pide una demo por WhatsApp.",
     schema: softwareApplicationSchema(
       "Qatuy",
       "Sistema de punto de venta, stock por almacén y caja por turno para negocios con RUC en Perú.",
