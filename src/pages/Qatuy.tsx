@@ -119,7 +119,7 @@ const FAQS = [
 
 const Qatuy = () => {
   useEffect(() => {
-    document.title = "Qatuy | Sistema de ventas con facturación electrónica SUNAT";
+    document.title = "Qatuy | Ventas y facturación electrónica SUNAT, Ayacucho";
   }, []);
 
   return (

@@ -89,7 +89,7 @@ const FAQS = [
 
 const Wasi = () => {
   useEffect(() => {
-    document.title = "Wasi Sys | Software para hoteles y hostales pequeños en Perú";
+    document.title = "Wasi Sys | Software para hostales y hoteles en Ayacucho";
   }, []);
 
   return (
