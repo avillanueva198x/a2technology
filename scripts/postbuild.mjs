@@ -97,9 +97,9 @@ const homeStaticContent = `
   <header class="a2-header"><div class="a2-wrap a2-nav"><a class="a2-brand" href="/"><img src="/logo.png" alt="" width="44" height="44" /><span>A2 Technology<small>Tu aliado en tecnología</small></span></a></div></header>
   <main class="a2-hero"><div class="a2-wrap">
   <h1>Tu negocio avanza.<br /><em>Tu tecnología<br /> también debería.</em></h1>
-  <p>Creamos y operamos sistemas de ventas, facturación electrónica SUNAT, gestión hotelera y reservas deportivas para pymes peruanas. Consultoría y desarrollo de software a medida.</p>
+  <p>Creamos y operamos sistemas de ventas e inventario, gestión hotelera y reservas deportivas para pymes peruanas. Consultoría y desarrollo de software a medida.</p>
   <ul>
-    <li><a href="/qatuy">Qatuy — sistema de ventas y facturación electrónica SUNAT</a></li>
+    <li><a href="/qatuy">Qatuy — sistema de ventas e inventario</a></li>
     <li><a href="/wasi">Wasi Sys — software para hoteles y hostales pequeños</a></li>
     <li><a href="/grass">GrassManager — sistema para canchas de fútbol</a></li>
     <li><a href="https://mikhunawasisys.a2technology.com.pe/login">Mikhuna Wasi SYS — sistema para restaurantes</a></li>
