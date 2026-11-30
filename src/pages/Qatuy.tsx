@@ -119,7 +119,7 @@ const FAQS = [
 
 const Qatuy = () => {
   useEffect(() => {
-    document.title = "Qatuy | Ventas y facturación electrónica SUNAT, Ayacucho";
+    document.title = "Qatuy | Ventas, stock y caja para tiendas con RUC en Perú";
   }, []);
 
   return (
@@ -137,9 +137,9 @@ const Qatuy = () => {
             Vende, controla tu stock y cierra tu caja sin cuaderno ni Excel.
           </h1>
           <p className="section-subtitle">
-            Punto de venta, inventario por almacén, caja por turno y facturación
-            electrónica SUNAT, en un sistema que creamos y atendemos nosotros
-            mismos.
+            Qatuy es el sistema web para tiendas con RUC. Escaneas el producto,
+            cobras, y el stock y la caja se actualizan en el mismo momento. Lo
+            configuramos y lo atendemos nosotros, desde Ayacucho.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a
@@ -167,7 +167,7 @@ const Qatuy = () => {
           <div className="text-center max-w-2xl mx-auto mb-12">
             <h2 className="section-title">Rubros que Qatuy atiende hoy</h2>
             <p className="section-subtitle mb-0">
-              Negocios reales ya usan Qatuy en estos rubros. Si el tuyo es
+              Rubros para los que está pensado Qatuy. Si el tuyo es
               distinto, escríbenos y lo revisamos juntos.
             </p>
           </div>
