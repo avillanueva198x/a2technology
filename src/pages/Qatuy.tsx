@@ -66,11 +66,17 @@ const RUBROS = [
 const PLANS = [
   {
     name: "Básico",
-    nota: "Incluye hasta 120 comprobantes electrónicos SUNAT al mes.",
+    items: [
+      "Ventas, inventario por almacén y caja por turno",
+      "Comprobantes electrónicos",
+    ],
   },
   {
     name: "Pro",
-    nota: "Para negocios que facturan con más de un RUC: hasta 5 empresas en un solo panel.",
+    items: [
+      "Todo lo del plan Básico",
+      "Varias empresas (RUC) en un mismo panel",
+    ],
   },
 ];
 
@@ -212,7 +218,11 @@ const Qatuy = () => {
             {PLANS.map((plan) => (
               <div key={plan.name} className="rounded-2xl bg-a2tech-surface border border-border p-6">
                 <div className="font-display text-xl text-white mb-2">{plan.name}</div>
-                <div className="text-sm text-muted-foreground">{plan.nota}</div>
+                <ul className="text-sm text-muted-foreground space-y-1.5 list-disc pl-5">
+                  {plan.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </Reveal>
@@ -223,7 +233,7 @@ const Qatuy = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-a2tech-teal hover:bg-a2tech-teal/90 text-a2tech-dark font-semibold text-sm h-11 px-6 shadow-[0_0_20px_rgba(47,224,199,0.3)] transition-all"
             >
-              Consultar por WhatsApp
+              Consultar precio por WhatsApp
             </a>
           </div>
           <p className="text-center text-xs text-muted-foreground mt-6">

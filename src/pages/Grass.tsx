@@ -52,11 +52,18 @@ const FUNCIONES = [
 const PLANS = [
   {
     name: "Básico",
-    nota: "Hasta 3 canchas y 120 comprobantes al mes, por acuerdo comercial.",
+    items: [
+      "Reservas por hora y caja por turno",
+      "Cafetín y tienda con control de stock",
+      "Permisos por rol",
+    ],
   },
   {
     name: "Pro",
-    nota: "Para complejos con más canchas que el plan Básico.",
+    items: [
+      "Todo lo del plan Básico",
+      "Mayor capacidad de canchas y usuarios",
+    ],
   },
 ];
 
@@ -66,8 +73,8 @@ const FAQS = [
     a: "Todavía no. Hoy el sistema entrega un recibo interno sin validez fiscal; la boleta y factura electrónica SUNAT están en desarrollo.",
   },
   {
-    q: "¿Cuántas canchas puedo registrar en el plan Básico?",
-    a: "Hasta 3. Si tienes más, lo ajustamos contigo antes de darte de alta.",
+    q: "¿Cuántas canchas puedo registrar?",
+    a: "Depende del plan. Escríbenos con el tamaño de tu complejo y te indicamos el plan que corresponde antes de darte de alta.",
   },
   {
     q: "¿Puedo vender bebidas y snacks en la cancha?",
@@ -181,7 +188,11 @@ const Grass = () => {
             {PLANS.map((plan) => (
               <div key={plan.name} className="rounded-2xl bg-a2tech-surface border border-border p-6">
                 <div className="font-display text-xl text-white mb-2">{plan.name}</div>
-                <div className="text-sm text-muted-foreground">{plan.nota}</div>
+                <ul className="text-sm text-muted-foreground space-y-1.5 list-disc pl-5">
+                  {plan.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </Reveal>
@@ -192,7 +203,7 @@ const Grass = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-a2tech-teal hover:bg-a2tech-teal/90 text-a2tech-dark font-semibold text-sm h-11 px-6 shadow-[0_0_20px_rgba(47,224,199,0.3)] transition-all"
             >
-              Consultar por WhatsApp
+              Consultar precio por WhatsApp
             </a>
           </div>
           <p className="text-center text-xs text-muted-foreground mt-6">
