@@ -1,9 +1,186 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import 'tailwindcss';
+
+@plugin 'tailwindcss-animate';
+@plugin '@tailwindcss/typography';
+
+@custom-variant dark (&:is(.dark *));
+
+@utility container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+  @media (width >= --theme(--breakpoint-sm)) {
+    max-width: none;
+  }
+  @media (width >= 1400px) {
+    max-width: 1400px;
+  }
+}
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-display: Space Grotesk, ui-sans-serif, system-ui, sans-serif;
+
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+
+  --color-a2tech-blue: #4c7cff;
+  --color-a2tech-teal: #2fe0c7;
+  --color-a2tech-teal-dark: #8ff3e4;
+  --color-a2tech-light: #f2f4f8;
+  --color-a2tech-dark: #05070b;
+  --color-a2tech-surface: #12161f;
+  --color-a2tech-surface-hover: #181d28;
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+  --animate-fade-in: fade-in 0.5s ease-out;
+  --animate-fade-out: fade-out 0.5s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-out {
+    0% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+}
+
+/*
+  The default border color has changed to `currentcolor` in Tailwind CSS v4,
+  so we've added these compatibility styles to make sure everything still
+  looks the same as it did with Tailwind CSS v3.
+
+  If we ever want to remove these styles, we need to add an explicit border
+  color utility to any element that depends on these defaults.
+*/
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentcolor);
+  }
+
+  /* Tailwind CSS v3 defaults kept on purpose: placeholder colour and the
+     pointer cursor on enabled buttons both changed in v4. */
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-gray-400);
+  }
+
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@utility bg-grid-pattern {
+  /* Subtle brand grid, fading toward the edges. Replaces the generic
+     Tailwind/shadcn boilerplate "hero-pattern" cross SVG.
+     Applied via ::before (not directly on the element) because CSS
+     mask-image clips the WHOLE element's paint, including its text/children
+     — putting the mask on the section itself was washing out the Hero copy. */
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    background-size: 42px 42px;
+    -webkit-mask-image: radial-gradient(
+      ellipse 75% 65% at 50% 0%,
+      black 35%,
+      transparent 100%
+    );
+    mask-image: radial-gradient(
+      ellipse 75% 65% at 50% 0%,
+      black 35%,
+      transparent 100%
+    );
+  }
+}
+
+@utility glow-teal {
+  /* Soft brand-color glow behind hero/CTA content, Linear/Vercel-style.
+     Also on ::before so it never masks/dims real content underneath. */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(
+      ellipse 60% 50% at 50% 0%,
+      rgba(47, 224, 199, 0.16),
+      transparent 70%
+    );
+  }
+}
 
 @layer base {
   :root {
@@ -61,7 +238,9 @@
   }
   
   .section-title {
-    @apply text-3xl md:text-4xl font-display font-bold mb-4 text-foreground;
+    /* Fixed line heights (v3 values): v4 sizes carry a ratio, which would
+       change the height wherever corporate.css overrides the font size. */
+    @apply text-3xl/9 md:text-4xl/10 font-display font-bold mb-4 text-foreground;
   }
 
   .section-subtitle {
@@ -69,43 +248,7 @@
   }
 
   .gradient-text {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-a2tech-blue to-a2tech-teal-dark;
-  }
-}
-
-@layer utilities {
-  /* Subtle brand grid, fading toward the edges. Replaces the generic
-     Tailwind/shadcn boilerplate "hero-pattern" cross SVG.
-     Applied via ::before (not directly on the element) because CSS
-     mask-image clips the WHOLE element's paint, including its text/children
-     — putting the mask on the section itself was washing out the Hero copy. */
-  .bg-grid-pattern {
-    position: relative;
-  }
-
-  .bg-grid-pattern::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    background-image:
-      linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
-    background-size: 42px 42px;
-    -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, black 35%, transparent 100%);
-    mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, black 35%, transparent 100%);
-  }
-
-  /* Soft brand-color glow behind hero/CTA content, Linear/Vercel-style.
-     Also on ::before so it never masks/dims real content underneath. */
-  .glow-teal::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    background: radial-gradient(ellipse 60% 50% at 50% 0%, rgba(47, 224, 199, 0.16), transparent 70%);
+    @apply bg-clip-text text-transparent bg-linear-to-r from-a2tech-blue to-a2tech-teal-dark;
   }
 }
 

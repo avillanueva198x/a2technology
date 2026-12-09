@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import { ArrowUpRight } from "lucide-react";
 const Footer = () => <footer className="a2-footer">
   <div className="a2-wrap a2-footer-top">

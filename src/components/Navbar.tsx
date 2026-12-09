@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 const links = [["Servicios", "services"], ["Productos", "products"], ["Experiencia", "production"], ["Cómo trabajamos", "process"], ["Nosotros", "about"]];
 const Navbar = () => {
