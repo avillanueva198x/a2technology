@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Blocks, Check, Cloud, Code2, Compass, GraduationCap, Handshake, Layers3, MessageCircle, Network, Scissors, ShieldCheck, Sparkles, Store, Hotel, Goal, Trophy, UtensilsCrossed } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Blocks, Check, Cloud, Code2, Compass, Handshake, Layers3, MessageCircle, Network, Sparkles, Store, Hotel, Goal, Trophy, UtensilsCrossed } from "lucide-react";
 
 const whatsapp = (context: string) => `https://wa.me/51931871964?text=${encodeURIComponent(`Hola A2 Technology. Me gustaría conversar sobre ${context}.`)}`;
 const services = [
@@ -12,11 +12,6 @@ const steps = [
   { title: "Acordamos el camino", text: "Definimos alcance, prioridades, entregables y responsabilidades antes de construir." },
   { title: "Construimos contigo", text: "Avanzamos por entregas, compartimos lo realizado y validamos con las personas que lo usarán." },
   { title: "Acompañamos la evolución", text: "Coordinamos la puesta en marcha y acordamos el soporte y las mejoras que tu operación necesita." },
-];
-// Only add approved, sanitized local captures. Never link client applications.
-const cases: { name: string; area: string; description: string; icon: typeof GraduationCap; image?: { src: string; alt: string } }[] = [
-  { name: "Mikhuna", area: "Alta Cocina · Instituto Juan Pablo II", description: "Software desarrollado a medida para el área de Alta Cocina. Una solución en uso en el instituto, construida alrededor de su contexto de trabajo.", icon: GraduationCap, image: { src: "/cases/jpii-alta-cocina.png", alt: "Pantalla de acceso de Mikhuna para Alta Cocina, sin datos personales" } },
-  { name: "Estilismos", area: "Estilismos · Instituto Juan Pablo II", description: "Sistema de gestión a medida para el área de Estilismos. Tecnología aplicada a las necesidades de una operación real.", icon: Scissors, image: { src: "/cases/jpii-estilismos.png", alt: "Pantalla de acceso del sistema de Estilismos, sin datos personales" } },
 ];
 const solutions = [
   { name: "Qatuy Sys", area: "Ventas e inventario", theme: "commerce", slug: "qatuy", icon: Store, description: "Ventas, cobros, inventario por almacén y caja para organizar la operación diaria de tu comercio.", url: "https://qatuysys.a2technology.com.pe/" },
@@ -60,11 +55,6 @@ const CorporateHome = () => <>
       <a className="a2-need-card" href={whatsapp("un sistema a medida para reemplazar mis procesos manuales")} target="_blank" rel="noopener noreferrer"><Code2 size={26} aria-hidden="true" /><h3>Mi operación necesita algo propio</h3><p>Trabajas entre Excel, cuadernos y mensajes, y necesitas conectar tu información.</p><span>Conversemos sobre tu proyecto <ArrowUpRight size={17} aria-hidden="true" /></span></a>
       <a className="a2-need-card" href={whatsapp("mejorar o integrar un sistema que ya tengo")} target="_blank" rel="noopener noreferrer"><Network size={26} aria-hidden="true" /><h3>Ya tengo software y quiero mejorarlo</h3><p>Necesitas integrar aplicaciones, automatizar tareas o hacer evolucionar tu sistema.</p><span>Cuéntanos qué quieres mejorar <ArrowUpRight size={17} aria-hidden="true" /></span></a>
     </div>
-  </div></section>
-  <section className="a2-section a2-cases" id="production"><div className="a2-wrap">
-    <div className="a2-section-heading"><div><p className="a2-eyebrow">EXPERIENCIA APLICADA</p><h2>Soluciones reales.<br /><span>Contextos diferentes.</span></h2></div><p>Así llevamos el desarrollo a medida a la práctica: sistemas que responden a las necesidades de quienes los utilizan.</p></div>
-    <div className="a2-cases-grid">{cases.map(({ name, area, description, icon: Icon, image }) => <article className="a2-case-card" key={name}>{image && <figure><img className="a2-case-image" src={image.src} alt={image.alt} loading="lazy" width="900" height="560" /><figcaption>Vista de acceso al sistema. Sin información privada.</figcaption></figure>}<div className="a2-case-body"><div className="a2-case-top"><Icon size={27} aria-hidden="true" /><span>SOFTWARE EN USO</span></div><p className="a2-card-kicker">{area}</p><h3>{name}</h3><p>{description}</p><div className="a2-case-tags"><span>Desarrollo a medida</span><span>Gestión institucional</span></div></div></article>)}</div>
-    <p className="a2-confidentiality"><ShieldCheck size={17} aria-hidden="true" /> Protegemos la información de nuestros clientes. No publicamos accesos ni datos de sus sistemas.</p>
   </div></section>
   <section className="a2-section a2-products" id="products" aria-labelledby="a2-products-title"><div className="a2-wrap">
     <div className="a2-section-heading"><div><p className="a2-eyebrow">TECNOLOGÍA PROPIA · CONSTRUIDA POR A2</p><h2 id="a2-products-title">No nos quedamos en las ideas.<br /><span>También construimos productos.</span></h2></div><p>Además de desarrollar a medida, creamos nuestras propias soluciones. Soluciones para comercio, hotelería, gastronomía, canchas y campeonatos.</p></div>
