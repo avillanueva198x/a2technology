@@ -69,12 +69,8 @@ const PLANS = [
 
 const FAQS = [
   {
-    q: "¿Wasi Sys ya emite boleta o factura electrónica?",
-    a: "Sí, al finalizar la estadía con el saldo en cero. Un cargo a mitad de estadía todavía no se puede facturar por separado.",
-  },
-  {
-    q: "¿Tiene módulo de limpieza o reportes?",
-    a: "Están en desarrollo. Avisamos apenas estén disponibles, sin costo adicional mientras llegan.",
+    q: "¿Wasi Sys emite boleta o factura electrónica?",
+    a: "Sí. Wasi Sys emite boleta y factura electrónica con SUNAT al finalizar la estadía; la activamos con el RUC de tu hotel durante la puesta en marcha.",
   },
   {
     q: "¿Puedo cobrar la tienda y la cochera además del hospedaje?",
