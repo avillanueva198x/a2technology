@@ -55,7 +55,7 @@ const PLANS = [
     items: [
       "Reservas, check-in y check-out",
       "Caja por turno, tienda de mostrador y cochera",
-      "Cobro con recibo y comprobante interno",
+      "Comprobantes electrónicos",
     ],
   },
   {
@@ -70,11 +70,7 @@ const PLANS = [
 const FAQS = [
   {
     q: "¿Wasi Sys emite boleta o factura electrónica?",
-    a: "Hoy el cobro de la estadía entrega un comprobante interno. La emisión de boleta y factura electrónica con SUNAT se habilita por cliente; consúltanos y coordinamos la puesta en marcha.",
-  },
-  {
-    q: "¿Tiene módulo de limpieza o reportes?",
-    a: "Están en desarrollo. Avisamos apenas estén disponibles, sin costo adicional mientras llegan.",
+    a: "Sí. Wasi Sys emite boleta y factura electrónica con SUNAT al finalizar la estadía; la activamos con el RUC de tu hotel durante la puesta en marcha.",
   },
   {
     q: "¿Puedo cobrar la tienda y la cochera además del hospedaje?",

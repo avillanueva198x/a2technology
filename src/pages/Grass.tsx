@@ -69,8 +69,8 @@ const PLANS = [
 
 const FAQS = [
   {
-    q: "¿Puedo cobrar con boleta o factura electrónica ya mismo?",
-    a: "Todavía no. Hoy el sistema entrega un recibo interno sin validez fiscal; la boleta y factura electrónica SUNAT están en desarrollo.",
+    q: "¿Puedo cobrar con boleta o factura electrónica?",
+    a: "Sí. GrassManager emite boleta y factura electrónica con SUNAT; la activamos con el RUC de tu complejo durante la puesta en marcha.",
   },
   {
     q: "¿Cuántas canchas puedo registrar?",
@@ -167,9 +167,8 @@ const Grass = () => {
             })}
           </Reveal>
           <p className="text-center text-xs text-muted-foreground mt-8 max-w-2xl mx-auto">
-            Hoy el cobro entrega un recibo interno sin validez fiscal. La boleta y
-            factura electrónica están en desarrollo; si tu complejo las necesita,
-            escríbenos y lo conversamos.
+            Cobra con recibo, boleta o factura electrónica SUNAT desde la misma
+            caja. Escríbenos y la activamos con el RUC de tu complejo.
           </p>
         </div>
       </section>

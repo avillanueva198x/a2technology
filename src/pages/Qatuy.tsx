@@ -68,7 +68,7 @@ const PLANS = [
     name: "Básico",
     items: [
       "Ventas, inventario por almacén y caja por turno",
-      "Facturación electrónica (según validación por RUC)",
+      "Comprobantes electrónicos",
     ],
   },
   {
@@ -82,12 +82,12 @@ const PLANS = [
 
 const FAQS = [
   {
-    q: "¿Qatuy ya emite factura y boleta electrónica?",
-    a: "Factura electrónica y nota de crédito ya están validadas con SUNAT en producción. La boleta electrónica está en su proceso final de validación y se habilita por RUC.",
+    q: "¿Qatuy emite factura y boleta electrónica?",
+    a: "Sí. Qatuy emite factura, boleta y nota de crédito electrónicas con SUNAT; las activamos con tu RUC durante la puesta en marcha.",
   },
   {
     q: "¿Cuánto cuesta?",
-    a: "Consúltanos por WhatsApp y te damos el plan que corresponde a tu negocio. Ventas, inventario multialmacén, caja por turno, compras, lotes y vencimiento, y exportación SIRE (beta) están incluidos en ambos planes.",
+    a: "Consúltanos por WhatsApp y te damos el plan que corresponde a tu negocio. Ventas, inventario multialmacén, caja por turno, compras, lotes y vencimiento, y exportación SIRE están incluidos en ambos planes.",
   },
   {
     q: "¿Funciona con varios almacenes o solo un local?",
@@ -95,7 +95,7 @@ const FAQS = [
   },
   {
     q: "¿Puedo vender a crédito (fiado)?",
-    a: "Sí, puedes registrar ventas a crédito con saldo abierto por cliente. Hoy no manejamos un plan de cuotas programadas.",
+    a: "Sí, puedes registrar ventas a crédito con saldo abierto por cliente.",
   },
   {
     q: "¿Maneja productos con fecha de vencimiento?",
@@ -107,7 +107,7 @@ const FAQS = [
   },
   {
     q: "¿Qué pasa con el PLE o el SIRE que pide mi contador?",
-    a: "Desde el período 2026-10, SUNAT ya no exige el PLE y trabaja con el SIRE. Qatuy incluye exportación SIRE en ambos planes, todavía en beta mientras la valida un contador. Pregúntale a tu contador qué necesita y te decimos si te sirve hoy.",
+    a: "Desde el período 2026-10, SUNAT ya no exige el PLE y trabaja con el SIRE. Qatuy incluye exportación SIRE en ambos planes. Pregúntale a tu contador qué necesita y lo dejamos listo contigo.",
   },
   {
     q: "¿Necesito instalar algo?",
@@ -194,12 +194,6 @@ const Qatuy = () => {
               );
             })}
           </Reveal>
-          <p className="text-center text-xs text-muted-foreground mt-8 max-w-2xl mx-auto">
-            Rubros que todavía no cubrimos del todo: ropa y calzado (variantes
-            de talla y color), cómputo y celulares, y repuestos (series e
-            IMEI). Si tu negocio es de alguno de estos, escríbenos y vemos si
-            Qatuy te sirve igual.
-          </p>
         </div>
       </section>
 
@@ -210,7 +204,7 @@ const Qatuy = () => {
             <h2 className="section-title">Planes</h2>
             <p className="section-subtitle mb-0">
               Todo lo demás —ventas, inventario multialmacén, caja por turno,
-              compras, lotes y vencimiento, y exportación SIRE (beta)— está
+              compras, lotes y vencimiento, y exportación SIRE— está
               incluido en ambos planes.
             </p>
           </div>
