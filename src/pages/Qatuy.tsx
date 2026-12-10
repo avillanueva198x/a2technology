@@ -68,7 +68,7 @@ const PLANS = [
     name: "Básico",
     items: [
       "Ventas, inventario por almacén y caja por turno",
-      "Facturación electrónica (según validación por RUC)",
+      "Comprobantes electrónicos",
     ],
   },
   {

@@ -167,9 +167,9 @@ const Grass = () => {
             })}
           </Reveal>
           <p className="text-center text-xs text-muted-foreground mt-8 max-w-2xl mx-auto">
-            Hoy el cobro entrega un recibo interno sin validez fiscal. La boleta y
-            factura electrónica están en desarrollo; si tu complejo las necesita,
-            escríbenos y lo conversamos.
+            La boleta y factura electrónica SUNAT llegan en las próximas
+            semanas; hoy el cobro entrega un recibo interno. Si tu complejo
+            la necesita ya, escríbenos y lo conversamos.
           </p>
         </div>
       </section>
