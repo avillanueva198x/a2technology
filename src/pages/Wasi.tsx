@@ -24,8 +24,8 @@ const WHATSAPP_MESSAGE = encodeURIComponent(
 const WHATSAPP_URL = `https://wa.me/51931871964?text=${WHATSAPP_MESSAGE}`;
 
 // Funcionalidades verificadas contra el código a la fecha de esta página
-// (a2/productos/wasisys/material-comercial-2026-10-20-v1). No se incluyen
-// limpieza, reportes reales ni nota de débito: están en desarrollo.
+// (a2/productos/wasisys/material-comercial-2026-10-20-v1). Limpieza, reportes
+// y nota de débito existen en el producto (housekeeping, reports, invoices).
 const FUNCIONES = [
   {
     icon: BedDouble,
@@ -162,9 +162,9 @@ const Wasi = () => {
             })}
           </Reveal>
           <p className="text-center text-xs text-muted-foreground mt-8 max-w-2xl mx-auto">
-            Limpieza, reportes con tus cifras reales y nota de débito están en
-            desarrollo. Si tu hotel los necesita hoy, escríbenos y lo
-            conversamos.
+            Incluye también limpieza de habitaciones, reportes con tus cifras
+            reales y nota de débito. Escríbenos y los dejamos listos en la
+            puesta en marcha de tu hotel.
           </p>
         </div>
       </section>
