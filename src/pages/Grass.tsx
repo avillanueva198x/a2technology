@@ -25,7 +25,7 @@ const WHATSAPP_URL = `https://wa.me/51931871964?text=${WHATSAPP_MESSAGE}`;
 
 // Funcionalidades verificadas contra el código a la fecha de esta página
 // (a2/productos/grass/material-comercial-2026-10-20-v1). La boleta/factura
-// electrónica aún no está conectada al cobro: hoy entrega recibo interno.
+// electrónica SUNAT sale desde el cobro, vía el servicio de integraciones.
 const FUNCIONES = [
   {
     icon: CalendarClock,
