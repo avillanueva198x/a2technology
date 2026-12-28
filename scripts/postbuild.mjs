@@ -53,6 +53,15 @@ const pages = {
       "grass"
     ),
   },
+  haytay: {
+    title: "Haytay Sys | Software para campeonatos deportivos",
+    description: "Inscripciones, fixture, mesa de control, pagos y tabla de posiciones para campeonatos de promociones, colegios y clubes. Pide una demo por WhatsApp.",
+    schema: softwareApplicationSchema(
+      "Haytay Sys",
+      "Sistema de gestión de campeonatos deportivos: inscripciones, programación de partidos, resultados, posiciones y pagos.",
+      "haytay"
+    ),
+  },
 };
 const shell = readFileSync("dist/index.html", "utf8");
 copyFileSync("dist/index.html", "dist/404.html");
@@ -103,7 +112,7 @@ const homeStaticContent = `
     <li><a href="/wasi">Wasi Sys — software para hoteles y hostales pequeños</a></li>
     <li><a href="/grass">GrassManager — sistema para canchas de fútbol</a></li>
     <li><a href="https://mikhunawasisys.a2technology.com.pe/login">Mikhuna Wasi SYS — sistema para restaurantes</a></li>
-    <li><a href="https://haytaysys.a2technology.com.pe/">Haytay Sys — gestión de campeonatos deportivos</a></li>
+    <li><a href="/haytay">Haytay Sys — gestión de campeonatos deportivos</a></li>
   </ul>
   </div></main>
 </div>
