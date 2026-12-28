@@ -19,8 +19,9 @@ test("home startup is styled and readable without changing other route shells", 
     assert.match(home, /<div id="a2-startup" class="corporate-site">/);
     assert.match(home, /Tu negocio avanza\./);
     assert.match(home, /href="\/qatuy"/);
+    assert.match(home, /href="\/haytay"/);
     assert.doesNotMatch(home, /display:\s*none|visibility:\s*hidden|opacity:\s*0/);
-    for (const route of ["qatuy", "wasi", "grass", "privacidad", "terminos", "404.html"]) {
+    for (const route of ["qatuy", "wasi", "grass", "haytay", "privacidad", "terminos", "404.html"]) {
       const file = route.endsWith(".html") ? route : `${route}/index.html`;
       const page = readFileSync(join(directory, "dist", file), "utf8");
       assert.doesNotMatch(page, /a2-home-startup|a2-startup/);

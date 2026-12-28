@@ -9,6 +9,7 @@ import Terms from "./pages/Terms";
 import Qatuy from "./pages/Qatuy";
 import Wasi from "./pages/Wasi";
 import Grass from "./pages/Grass";
+import Haytay from "./pages/Haytay";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -26,6 +27,7 @@ const App = () => (
           <Route path="/qatuy" element={<Qatuy />} />
           <Route path="/wasi" element={<Wasi />} />
           <Route path="/grass" element={<Grass />} />
+          <Route path="/haytay" element={<Haytay />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
