@@ -83,7 +83,7 @@ const Contact = () => {
         </div>
 
         <div className="grid md:grid-cols-2 gap-12">
-          <div>
+          <div className="min-w-0">
             <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label htmlFor="user_name" className="block text-sm font-medium text-foreground/80 mb-1">
@@ -182,7 +182,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <p className="font-medium text-foreground">Email</p>
-                  <a href="mailto:contacto@a2technology.com.pe" className="text-a2tech-blue hover:text-a2tech-teal transition-colors">
+                  <a href="mailto:contacto@a2technology.com.pe" className="[overflow-wrap:anywhere] text-a2tech-blue hover:text-a2tech-teal transition-colors">
                         contacto@a2technology.com.pe
                   </a>
                 </div>

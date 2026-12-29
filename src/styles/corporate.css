@@ -161,7 +161,27 @@
 .a2-real-product .a2-product-body>p:not(.a2-card-kicker){font-size:14px;line-height:1.7;max-width:none}
 .a2-real-product .a2-product-body>a{margin-top:auto;min-height:44px;font-size:13px}
 .a2-product-tournaments{--showcase-bg:#fff0dc;--showcase-ink:#793600;--showcase-accent:#bf5909}
-.a2-products-grid>.a2-product-tournaments{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr;align-items:stretch}
-.a2-product-tournaments .a2-real-product-preview{aspect-ratio:16/9;height:100%;border-bottom:0}
-@media(max-width:700px){.a2-products-grid{grid-template-columns:minmax(0,1fr);gap:22px}.a2-products-grid>.a2-product-tournaments{display:flex;grid-column:auto}.a2-real-product .a2-product-body{padding:22px}.a2-real-product-heading h3{font-size:23px}.a2-product-tournaments .a2-real-product-preview{height:auto}.a2-real-product-label{font-size:9px;padding:6px 8px}}
+@media(max-width:700px){.a2-products-grid{grid-template-columns:minmax(0,1fr);gap:22px}.a2-real-product .a2-product-body{padding:22px}.a2-real-product-heading h3{font-size:23px}.a2-real-product-label{font-size:9px;padding:6px 8px}}
+.a2-product-health{--showcase-bg:#e0f2fe;--showcase-accent:#0b6e99}
+.a2-product-business{--showcase-bg:#e6ecfb;--showcase-accent:#34509c}
+.a2-real-product-heading h3{min-width:0}
+@media(min-width:1101px){
+  .a2-products-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .a2-products-grid>.a2-product-featured{grid-column:span 2}
+  .a2-product-card:not(.a2-product-featured) .a2-product-body{padding:20px}
+  .a2-product-card:not(.a2-product-featured) h3{font-size:20px}
+}
+@media(max-width:700px){
+  .a2-products-grid{gap:14px}
+  .a2-product-card:not(.a2-product-featured) .a2-real-product-preview{display:none}
+  .a2-product-card:not(.a2-product-featured) .a2-product-body{padding:16px 18px 8px}
+  .a2-product-card:not(.a2-product-featured) .a2-product-body>.a2-card-kicker{margin:0}
+  .a2-product-card:not(.a2-product-featured) .a2-product-body>p:not(.a2-card-kicker){margin:6px 0 12px;line-height:1.55}
+  .a2-product-card:not(.a2-product-featured) .a2-product-body>a{padding-top:8px}
+}
 @media(prefers-reduced-motion:reduce){.a2-real-product-preview img{transition:none}.a2-real-product-preview:hover img{transform:none}}
+@media (max-width:1024px),(pointer:coarse){
+  .a2-footer-top>div:not(:first-child),.a2-footer-top nav{gap:0}
+  .a2-footer-top a,.a2-footer-bottom a{min-height:44px;min-width:44px}
+  .a2-footer-bottom a{display:inline-flex;align-items:center}
+}

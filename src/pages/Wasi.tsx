@@ -247,12 +247,12 @@ const Wasi = () => {
             <BedDouble className="h-4 w-4" />
             Pedir una demo por WhatsApp
           </a>
-          <p className="text-xs text-muted-foreground mt-6">
-            <Link to="/privacidad" className="hover:text-a2tech-teal transition-colors">
+          <p className="text-xs text-muted-foreground mt-2.5">
+            <Link to="/privacidad" className="inline-flex min-h-11 items-center hover:text-a2tech-teal transition-colors">
               Política de Privacidad
             </Link>
             {" · "}
-            <Link to="/terminos" className="hover:text-a2tech-teal transition-colors">
+            <Link to="/terminos" className="inline-flex min-h-11 items-center hover:text-a2tech-teal transition-colors">
               Términos y Condiciones
             </Link>
           </p>
