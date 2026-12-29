@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Blocks, Check, Cloud, Code2, Compass, GraduationCap, Handshake, Layers3, MessageCircle, Network, Scissors, ShieldCheck, Sparkles, Store, Hotel, Goal, Trophy, UtensilsCrossed } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Blocks, Check, Cloud, Code2, Compass, GraduationCap, Handshake, Layers3, MessageCircle, Network, Scissors, ShieldCheck, Sparkles, Store, Hotel, Goal, Trophy, UtensilsCrossed, Smile, PawPrint, Calculator, UsersRound, Dumbbell } from "lucide-react";
 
 const whatsapp = (context: string) => `https://wa.me/51931871964?text=${encodeURIComponent(`Hola A2 Technology. Me gustaría conversar sobre ${context}.`)}`;
 const services = [
@@ -18,12 +18,17 @@ const cases: { name: string; area: string; description: string; icon: typeof Gra
   { name: "Mikhuna", area: "Alta Cocina · Instituto Juan Pablo II", description: "Software desarrollado a medida para el área de Alta Cocina. Una solución en uso en el instituto, construida alrededor de su contexto de trabajo.", icon: GraduationCap, image: { src: "/cases/jpii-alta-cocina.png", alt: "Pantalla de acceso de Mikhuna para Alta Cocina, sin datos personales" } },
   { name: "Estilismos", area: "Estilismos · Instituto Juan Pablo II", description: "Sistema de gestión a medida para el área de Estilismos. Tecnología aplicada a las necesidades de una operación real.", icon: Scissors, image: { src: "/cases/jpii-estilismos.png", alt: "Pantalla de acceso del sistema de Estilismos, sin datos personales" } },
 ];
-const solutions = [
-  { name: "Qatuy Sys", area: "Ventas e inventario", theme: "commerce", slug: "qatuy", icon: Store, description: "Ventas, cobros, inventario por almacén y caja para organizar la operación diaria de tu comercio.", url: "https://qatuysys.a2technology.com.pe/" },
-  { name: "Wasi Sys", area: "Gestión hotelera", theme: "hospitality", slug: "wasi", icon: Hotel, description: "Reservas, habitaciones, estadías y operaciones de recepción, conectadas en un solo sistema para tu hotel.", url: "https://wasisys.a2technology.com.pe/" },
-  { name: "GrassManager", area: "Reservas de canchas", theme: "sports", slug: "grass", icon: Goal, description: "Organiza los horarios y las reservas de tus canchas y lleva el control de tu centro deportivo.", url: "https://grassmanager.a2technology.com.pe/" },
+const solutions: { name: string; area: string; theme: string; slug: string; icon: typeof Store; description: string; url: string; featured?: boolean }[] = [
+  { name: "Qatuy Sys", area: "Ventas e inventario", theme: "commerce", slug: "qatuy", icon: Store, description: "Ventas, cobros, inventario por almacén y caja para organizar la operación diaria de tu comercio.", url: "https://qatuysys.a2technology.com.pe/", featured: true },
+  { name: "Wasi Sys", area: "Gestión hotelera", theme: "hospitality", slug: "wasi", icon: Hotel, description: "Reservas, habitaciones, estadías y operaciones de recepción, conectadas en un solo sistema para tu hotel.", url: "https://wasisys.a2technology.com.pe/", featured: true },
   { name: "Mikhuna Wasi Sys", area: "Restaurantes", theme: "dining", slug: "mikhuna", icon: UtensilsCrossed, description: "Conecta pedidos, cocina, inventario y caja para acompañar la atención de tu restaurante.", url: "https://mikhunawasisys.a2technology.com.pe/login" },
+  { name: "OdontoSys", area: "Consultorios odontológicos", theme: "health", slug: "odontosys", icon: Smile, description: "Agenda, historia clínica, odontograma, presupuestos y caja para ordenar la atención de tu consultorio dental.", url: "https://odontosys.a2technology.com.pe/" },
+  { name: "VET SYS", area: "Clínicas veterinarias", theme: "health", slug: "vetsys", icon: PawPrint, description: "Agenda, historias clínicas, vacunas, caja, inventario y tienda en un solo sistema para tu veterinaria.", url: "https://vetsys.a2technology.com.pe/" },
+  { name: "IronClub Sys", area: "Gestión de gimnasios", theme: "sports", slug: "ironclub", icon: Dumbbell, description: "Socios, membresías, control de asistencia, clases grupales, rutinas, tienda y caja en una sola plataforma para tu gimnasio.", url: "https://ironclub.a2technology.com.pe/" },
+  { name: "GrassManager", area: "Reservas de canchas", theme: "sports", slug: "grass", icon: Goal, description: "Organiza los horarios y las reservas de tus canchas y lleva el control de tu centro deportivo.", url: "https://grassmanager.a2technology.com.pe/" },
   { name: "Haytay Sys", area: "Campeonatos deportivos", theme: "tournaments", slug: "haytay", icon: Trophy, description: "Registra equipos, programa partidos, carga resultados y comparte el cronograma y las posiciones de tu campeonato.", url: "https://haytaysys.a2technology.com.pe/" },
+  { name: "Contalogy", area: "Contabilidad", theme: "business", slug: "contalogy", icon: Calculator, description: "Asientos, libros, conciliación bancaria, impuestos y estados financieros para tu empresa o estudio contable.", url: "https://contalogy.a2technology.com.pe/" },
+  { name: "Qaway Sys", area: "Planilla y asistencia", theme: "business", slug: "qaway", icon: UsersRound, description: "Asistencia desde el celular, planillas y boletas para administrar el pago de tu equipo.", url: "https://qawaysys.a2technology.com.pe/" },
 ];
 
 const CorporateHome = () => <>
@@ -67,10 +72,10 @@ const CorporateHome = () => <>
     <p className="a2-confidentiality"><ShieldCheck size={17} aria-hidden="true" /> Protegemos la información de nuestros clientes. No publicamos accesos ni datos de sus sistemas.</p>
   </div></section>
   <section className="a2-section a2-products" id="products" aria-labelledby="a2-products-title"><div className="a2-wrap">
-    <div className="a2-section-heading"><div><p className="a2-eyebrow">TECNOLOGÍA PROPIA · CONSTRUIDA POR A2</p><h2 id="a2-products-title">No nos quedamos en las ideas.<br /><span>También construimos productos.</span></h2></div><p>Además de desarrollar a medida, creamos nuestras propias soluciones. Soluciones para comercio, hotelería, gastronomía, canchas y campeonatos.</p></div>
-    <div className="a2-products-grid">{solutions.map(({ name, area, description, icon: Icon, theme, url, slug }) => <article className={`a2-product-card a2-product-${theme} a2-real-product`} key={slug}>
+    <div className="a2-section-heading"><div><p className="a2-eyebrow">TECNOLOGÍA PROPIA · CONSTRUIDA POR A2</p><h2 id="a2-products-title">No nos quedamos en las ideas.<br /><span>También construimos productos.</span></h2></div><p>Además de desarrollar a medida, creamos nuestras propias soluciones. Soluciones para comercio, hospitalidad, salud, deporte y gestión de empresas.</p></div>
+    <div className="a2-products-grid">{solutions.map(({ name, area, description, icon: Icon, theme, url, slug, featured }) => <article className={`a2-product-card a2-product-${theme} a2-real-product${featured ? " a2-product-featured" : ""}`} key={slug}>
       <a className="a2-real-product-preview" href={url} target="_blank" rel="noopener noreferrer" aria-label={`Conocer ${name} (abre en otra pestaña)`}>
-        <img src={`/products/${slug}-800.webp`} srcSet={`/products/${slug}-480.webp 480w, /products/${slug}-800.webp 800w, /products/${slug}-1200.webp 1200w`} sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1264px) calc((100vw - 90px) / 2), 587px" width="1200" height="675" alt={`Presentación actual de ${name}`} loading="lazy" decoding="async" />
+        <img src={`/products/${slug}-800.webp`} srcSet={`/products/${slug}-480.webp 480w, /products/${slug}-800.webp 800w, /products/${slug}-1200.webp 1200w`} sizes={`(max-width: 700px) calc(100vw - 40px), (max-width: 1100px) calc((100vw - 90px) / 2), ${featured ? "590px" : "285px"}`} width="1200" height="675" alt={`Presentación actual de ${name}`} loading="lazy" decoding="async" />
         <span className="a2-real-product-label">Vista del producto <ArrowUpRight size={14} aria-hidden="true" /></span>
       </a>
       <div className="a2-product-body"><p className="a2-card-kicker">{area}</p><div className="a2-real-product-heading"><span className="a2-showcase-icon"><Icon size={24} aria-hidden="true" /></span><h3>{name}</h3></div><p>{description}</p>
